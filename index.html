@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Parviz Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="shortcut icon"
+      href="https://i.postimg.cc/9fqYVvxh/logo.png"
+      type="image/x-icon"
+    />
+  </head>
+  <body>
+    <main>
+      <aside class="sidebar" data-sidebar>
+        <div class="sidebar-info">
+          <figure class="avatar-box">
+            <img
+              src="./icon.png"
+              alt="avatar"
+              width="80"
+            >
+          </figure>
+
+          <div class="info-content">
+            <h1 class="name" title="Richard Hanrick">Парвиз Арипжан</h1>
+          </div>
+
+          <button class="info-more-btn" data-sidebar-btn>
+            <span>Контакты</span>
+            <ion-icon name="chevron-down"></ion-icon>
+          </button>
+        </div>
+
+        <div class="sidebar-info-more">
+          <div class="separator"></div>
+
+          <ul class="contacts-list">
+            <li class="contact-item">
+              <div class="icon-box">
+                <ion-icon name="mail-outline"></ion-icon>
+              </div>
+
+              <div class="contact-info">
+                <p class="contact-title">Email</p>
+
+                <a href="parviz010903@gmail.com" class="contact-link"
+                  >parviz010903@gmail.com</a
+                >
+              </div>
+            </li>
+
+            <li class="contact-item">
+              <div class="icon-box">
+                <ion-icon name="phone-portrait-outline"></ion-icon>
+              </div>
+
+              <div class="contact-info">
+                <p class="contact-title">Телефон</p>
+
+                <a href="tel:+77478217061" class="contact-link"
+                  >+7(747)821-70-61</a
+                >
+              </div>
+            </li>
+
+            <li class="contact-item">
+              <div class="icon-box">
+                <ion-icon name="location-outline"></ion-icon>
+              </div>
+
+              <div class="contact-info">
+                <p class="contact-title"></p>
+
+                <address>Казахстан, Алматы</address>
+              </div>
+            </li>
+          </ul>
+
+         
+      </aside>
+
+      <div class="main-content">
+        
+
+        <article class="about active" data-page="about">
+          <header>
+            <h2 class="h2 article-title">ОБO МНЕ</h2>
+          </header>
+
+          <section class="about-text">
+            <p>
+             У меня нет никакого опыта. Я человек целеустремленный и ответственный, начинающий специалист, обладающий высокой степенью внимательности, стремлением к профессиональному росту. Готов активно учиться и выполнять любую сложную работу.
+            </p>
+          
+          </section>
+
+          <section class="service">
+            <h3 class="h3 service-title">ОБРАЗОВАНИЕ</h3>
+
+            <ul class="service-list">
+              <li class="service-item">
+                <div class="service-icon-box">
+                  <img
+                    src="https://i.postimg.cc/4389jZkP/icon-design.png"
+                    alt="icon"
+                    width="40"
+                  />
+                </div>
+
+                <div class="service-content-box">
+                  <h4 class="h4 service-item-title">БАКАЛАВР</h4>
+                  <p class="service-item-text">
+                    Международный университет информационных технологий (МУИТ)<br>
+Специальность: Бакалавр по направлению "Информатизация и системность"<br>
+Город: Алматы<br>
+Год выпуска: 2024 (Предполагается, так как бакалавр 4 года)<br>
+                  </p>
+                </div>
+              </li>
+
+              <li class="service-item">
+                <div class="service-icon-box">
+                  <img
+                    src="https://i.postimg.cc/ZqgqrqzG/icon-dev.png"
+                    alt="icon"
+                    width="40"
+                  />
+                </div>
+
+                <div class="service-content-box">
+                  <h4 class="h4 service-item-title">НАВЫКИ</h4>
+                  <p class="service-item-text">
+                    Администрирование LINUX<br>
+
+                    Работа с Cisco Packet Tracer<br>
+
+                    C++<br>
+
+                    Java<br>
+
+                    Понимание принципов работы сетей и защиты данных<br>
+
+                    COURSERA (Вероятно, курсы)
+                  </p>
+                </div>
+              
+            </ul>
+          </section>
+          <section class="language">
+    <div class="language-skill">
+        <p class="contact-title" style="font-size: 16px;">Казахский</p>
+        <div class="progress-bar">
+            <div class="progress-fill fill-kazakh progress-fill-initial"></div> 
+        </div>
+    </div>
+    <div class="language-skill">
+        <p class="contact-title" style="font-size: 16px;">Русский</p>
+        <div class="progress-bar">
+            <div class="progress-fill fill-russian progress-fill-initial"></div>
+        </div>
+    </div>
+    <div class="language-skill">
+        <p class="contact-title" style="font-size: 16px;">Английский</p>
+        <div class="progress-bar">
+            <div class="progress-fill fill-english progress-fill-initial"></div>
+        </div>
+    </div>
+</section>
+
+      </div>
+    </main>
+
+    <script src="main.js"></script>
+   
+        
+
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+  const progressFills = document.querySelectorAll('.progress-fill')
+
+  // Убираем задержку setTimeout вокруг всего цикла,
+  // и используем более надежный метод.
+
+  progressFills.forEach((fill) => {
+    // 1. Убеждаемся, что все элементы имеют начальную ширину 0%
+    //    (это происходит через класс 'progress-fill-initial')
+
+    // 2. !!! САМОЕ ГЛАВНОЕ: Заставляем браузер перерисовать элемент (reflow).
+    //    Это гарантирует, что он видит ширину 0% ДО перехода.
+    void fill.offsetWidth // Эта строка решает проблему с таймингом!
+
+    // 3. Через 100 миллисекунд удаляем класс, чтобы запустить анимацию
+    setTimeout(() => {
+      // Удаляем класс, который устанавливает width: 0%
+      fill.classList.remove('progress-fill-initial')
+
+      // ВАЖНО: Мы больше НЕ устанавливаем width через fill.style.width.
+      // Браузер теперь берет конечную ширину (95%, 90%) из классов CSS (.fill-kazakh)
+      // и запускает transition.
+    }, 100)
+  })
+})
+
+    </script>
+  </body>
+</html>
